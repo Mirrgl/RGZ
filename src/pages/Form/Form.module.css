@@ -1,0 +1,18 @@
+.page {
+  composes: page from "../../styles/shared.module.css";
+}
+
+.card {
+  composes: card from "../../styles/shared.module.css";
+  max-width: 720px;
+}
+
+.title {
+  composes: title from "../../styles/shared.module.css";
+  margin: 0 0 24px;
+}
+
+.backButton {
+  composes: backButton from "../../styles/shared.module.css";
+  margin-top: 20px;
+}
